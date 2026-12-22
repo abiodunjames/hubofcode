@@ -6,15 +6,10 @@ categories:
 tags:
 - engineering
 - management
+image: https://substackcdn.com/image/fetch/$s_!l09E!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b8b2fbf-fabe-49c1-a564-f4fec7695859_2661x706.png
 ---
 
-  
-File Settings
-
-Done
-
-
-![](https://substackcdn.com/image/fetch/$s_!l09E!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b8b2fbf-fabe-49c1-a564-f4fec7695859_2661x706.png)
+ ![](https://substackcdn.com/image/fetch/$s_!l09E!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b8b2fbf-fabe-49c1-a564-f4fec7695859_2661x706.png)
 
 A team can quickly go from a healthy state to an unhealthy state.
 
