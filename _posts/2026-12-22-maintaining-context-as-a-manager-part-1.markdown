@@ -1,10 +1,9 @@
 ---
 title: Maintaining Context as a Manager Part 1
 date: 2026-12-22 16:07:00 Z
+image: https://substackcdn.com/image/fetch/$s_!Vb4l!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc621215-6c0d-456d-b623-9d4a8b0c5a5e_6000x4000.jpeg
 ---
 
-
-[](https://substackcdn.com/image/fetch/$s_!Vb4l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc621215-6c0d-456d-b623-9d4a8b0c5a5e_6000x4000.jpeg)
 
 ![](https://substackcdn.com/image/fetch/$s_!Vb4l!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc621215-6c0d-456d-b623-9d4a8b0c5a5e_6000x4000.jpeg)
 
